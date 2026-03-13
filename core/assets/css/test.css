@@ -1,0 +1,304 @@
+body {
+	color: #FFFFFF;
+}
+
+a, a:hover, a:active, a:focus {
+	color: #FFFFFF;
+}
+
+a:hover, a:active, a:focus, .btn:active, .btn:focus { 
+	outline-style: none; 
+	-moz-outline-style: none; 
+	text-decoration: none; 
+}
+
+.alles {
+	position:fixed;
+	top:0px;
+	left:0px;
+	width:100%;
+	height: 100%;
+	overflow:hidden;
+	z-index: -1;
+}
+
+.alles2 {
+	width: 100%;
+	position: fixed;
+	text-align:center;
+	top:0;
+	left:0;
+	z-index: -1;
+}
+
+
+
+.boxjes {
+	margin-top: 20px;
+}
+
+.cirkel {
+	margin: 0 auto;
+	margin-top: 40px;
+	margin-bottom: 40px;
+	padding-top: 16px;
+	height: 132px;
+	width: 132px;
+	text-align: center;
+	-webkit-border-radius: 50%;
+	-moz-border-radius: 50%;
+	border-radius: 50%;
+	background-color: #821A26;
+}
+
+.cirkel2 {
+	margin: 0 auto;
+	height: 100px;
+	width: 100px;
+	padding-top: 16px;
+	text-align: center;
+	-webkit-border-radius: 50%;
+	-moz-border-radius: 50%;
+	border-radius: 50%;
+	background-color: #891A28;
+}
+
+.cirkel3 {
+	margin: 0 auto;
+	height: 68px;
+	width: 68px;
+	text-align: center;
+	-webkit-border-radius: 50%;
+	-moz-border-radius: 50%;
+	border-radius: 50%;
+	background-color: #9C1A2D;
+}
+
+.cirkel3 img {
+	margin-top: -30px;
+	margin-left: -2px;
+}
+
+.infobalk {
+	background: rgba(0, 0, 0, 0.3);
+	-webkit-border-radius: 6px;
+	-moz-border-radius: 6px;
+	border-radius: 6px;
+	line-height: 36px;
+	border: 3px solid #5B1A23;
+	box-shadow: 0px 3px 0px 0px rgba(0, 0, 0, 0.7);
+	margin-bottom: 16px;
+}
+
+
+.clear {
+	clear: both;
+}
+
+
+input, select, textarea {
+	line-height: 22px;
+	-webkit-border-radius: 6px;
+	-moz-border-radius: 6px;
+	border-radius: 6px;
+	color: #CCA1B0;
+	background-color: #461A1D;
+	border: 3px solid #7F1A21;
+	-webkit-box-shadow: 0px 3px 0px 0px rgba(0, 0, 0, 0.3);
+	-moz-box-shadow:    0px 3px 0px 0px rgba(0, 0, 0, 0.3);
+	box-shadow:         0px 3px 0px 0px rgba(0, 0, 0, 0.3);
+	width: 80%;
+	padding: 8px 10px;
+	margin-top: 8px;
+}
+
+input:hover, select:hover, textarea:hover {
+	background-color: #521D23;
+	border: 3px solid #8B1A23;
+}
+
+input:focus, textarea:focus {
+	background-color: #461A1D;
+	-webkit-box-shadow: 0px 1px 0px 1px rgba(0, 0, 0, 0.3);
+	-moz-box-shadow:    0px 1px 0px 1px rgba(0, 0, 0, 0.3);
+	box-shadow:         0px 1px 0px 1px rgba(0, 0, 0, 0.3);
+	-webkit-transform:translate(0,2px);
+	-ms-transform:translate(0,2px);
+	transform:translate(0,2px);
+}
+
+
+
+
+
+.goodbutton {
+	background-color: #3AC12E !important;
+	border: 3px solid #44E035 !important;
+}
+
+.goodbutton:hover {
+	background-color: #41D834 !important;
+	border: 3px #49F23A solid !important;
+}
+
+.goodbutton:focus {
+	background-color:#33AA29 !important;
+	border-color:#2A8C21 !important;
+}
+
+
+
+.donebutton {
+	margin: auto;
+	-webkit-border-radius: 6px;
+	-moz-border-radius: 6px;
+	border-radius: 6px;
+	color: #FFFFFF;
+	background-color: #111111;
+	border: 3px solid #494949;
+	-webkit-box-shadow: 0px 3px 0px 0px rgba(0, 0, 0, 0.3);
+	-moz-box-shadow:    0px 3px 0px 0px rgba(0, 0, 0, 0.3);
+	box-shadow:         0px 3px 0px 0px rgba(0, 0, 0, 0.3);
+	line-height: 10px;
+	width: 80%;
+	padding: 8px 10px;
+	margin-top: 8px;
+}
+
+.lookevent {
+	float: left;
+	background-color: #9C1A2D;
+	border-radius: 4px;
+	overflow: hidden;
+	transition: all 500ms ease;
+	width: 140px;
+	height: 184px;
+	margin-right: 5px;
+	margin-bottom: 5px;
+	text-align: center;
+}
+
+.lookinz {
+	height: 110px;
+}
+
+.lookevent:hover {
+	background-color: #AA1A31;
+}
+
+.looknaam {
+	padding-top: 4px;
+	width: 140px;
+	overflow: hidden;
+	paddin-bottom: 4px;
+	text-align: center;
+}
+
+.lookstem {
+	width: 140px;
+	padding-top: 4px;
+	padding-bottom: 4px;
+	text-align: center;
+}
+
+.floatRight {
+	float: right;
+}
+
+.floatLeft {
+	float: left;
+}
+
+
+.goldevent {
+	background-color: #EFA823;
+	overflow: hidden;
+	border-radius: 4px;
+	-webkit-box-shadow: 0px 3px 0px 0px rgba(0, 0, 0, 0.5);
+	-moz-box-shadow:    0px 3px 0px 0px rgba(0, 0, 0, 0.5);
+	box-shadow:         0px 3px 0px 0px rgba(0, 0, 0, 0.5);
+	margin-bottom: 14px;
+}
+
+.silverevent {
+	background-color: #DBDBDB;
+	overflow: hidden;
+	border-radius: 4px;
+	-webkit-box-shadow: 0px 3px 0px 0px rgba(0, 0, 0, 0.5);
+	-moz-box-shadow:    0px 3px 0px 0px rgba(0, 0, 0, 0.5);
+	box-shadow:         0px 3px 0px 0px rgba(0, 0, 0, 0.5);
+	margin-bottom: 14px;
+}
+
+.bronzeevent {
+	background-color: #7F3300;
+	overflow: hidden;
+	border-radius: 4px;
+	-webkit-box-shadow: 0px 3px 0px 0px rgba(0, 0, 0, 0.5);
+	-moz-box-shadow:    0px 3px 0px 0px rgba(0, 0, 0, 0.5);
+	box-shadow:         0px 3px 0px 0px rgba(0, 0, 0, 0.5);
+	margin-bottom: 14px;
+}
+
+.goldevent .eventhead {
+	background: radial-gradient(#CE9129, #FFC76D);
+}
+
+.silverevent .eventhead {
+	background: radial-gradient(#A8A8A8, #FFFFFF);
+}
+
+.bronzeevent .eventhead {
+	background: radial-gradient(#562200, #C14A00);
+}
+
+.goldevent img, .silverevent img, .bronzeevent img {
+	margin-right: 14px;
+	margin-top: 14px;
+}
+
+.eventhead {
+	border-radius: 100%;
+	width: 64px;
+	height: 64px;
+	overflow: hidden;
+	margin: 6px;
+	float: left;
+}
+
+.eventhead img {
+	margin-top: -6px;
+}
+
+.eventuitleg {
+	width: 100%;
+	padding: 4px 14px;
+	font-size: 11px;
+	background-color: rgba(0,0,0,0.5);
+}
+
+.eventbeschrijving {
+	margin-top: 16px;
+	margin-left: 14px;
+	float: left;
+}
+
+.eventnaam {
+	font-weight: bold;
+	text-shadow: 0px 0px 3px rgba(0, 0, 0, 1);
+}
+
+.eventpunten {
+	text-shadow: 0px 0px 3px rgba(0, 0, 0, 1);
+}
+
+.kvdwimg {
+	max-width: 100%;
+	height: auto;
+	border-radius: 4px;
+	-webkit-box-shadow: 0px 3px 0px 0px rgba(0, 0, 0, 0.5);
+	-moz-box-shadow:    0px 3px 0px 0px rgba(0, 0, 0, 0.5);
+	box-shadow:         0px 3px 0px 0px rgba(0, 0, 0, 0.5);
+}
+
+

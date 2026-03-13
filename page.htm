@@ -1,0 +1,30 @@
+<?php
+
+$url = 'http://' . $_SERVER['SERVER_NAME'] . $_SERVER['REQUEST_URI'];
+if (strpos($url,'api') === false) {
+
+?>
+<!DOCTYPE html>
+<html>
+	<head>
+		<!-- Never gonna give you up, never gonna let you down.. -->
+		<meta charset="utf-8">
+		<meta http-equiv="X-UA-Compatible" content="IE=edge">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+		<meta name="description" content="Join millions in the planet's most popular virtual world for teens. Create your avatar, meet new friends, role play, and build amazing spaces.">
+		<meta name="keywords" content="<?php echo Config::R('hotel_name'); ?>,Hotel,<?php echo Config::R('hotel_name'); ?> Hotel,Habbo,Retro,Habbo Retro,Gratis Credits,Free,Free Credits,Retro">
+
+		<title><?php echo Config::R('hotel_name').' - '.$this->Title; ?></title>
+		<?php echo implode($this->CSS); ?>
+		<?php echo implode($this->JS); ?>
+		<?php echo $this->Favicon; ?>
+		<?php echo $this->HeadData; ?>
+	</head>
+
+	<body>
+		<?php echo $this->Body['content']; ?>
+	</body>
+</html>
+<?php } else { ?>
+	<?php echo $this->Body['content']; ?>
+<?php } ?>

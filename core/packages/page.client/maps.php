@@ -1,0 +1,10 @@
+<?php
+if (Users::$Session !== false)
+{
+    if(Users::$Session->GetFromDb('client_lock') == '1') {
+        $this->Map('/client', 'no_access.php');
+    } else {
+        $this->Map('/client', 'client.php');
+    }
+}
+?>
